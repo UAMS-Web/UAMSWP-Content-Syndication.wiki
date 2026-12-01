@@ -1,6 +1,6 @@
 # Shortcode attributes
 
-Written against v1.4.5.4.
+Written against v1.4.5.5.
 
 Every attribute `[uamswp_news]` accepts, grouped by what it controls. All are optional. An attribute not listed here is dropped. The defaults are declared in `$defaults_atts` in [`includes/class-uams-syndicate-shortcode-base.php`](https://github.com/UAMS-Web/UAMSWP-Content-Syndication/blob/master/includes/class-uams-syndicate-shortcode-base.php), and the `uamswp_content_syndicate_default_atts` filter can change them site-wide ([Filters and actions](Filters-and-actions)).
 
@@ -36,7 +36,7 @@ The source site must support the `filter` parameter for these to work: [Filterin
 | --- | --- | --- |
 | `count` | not set | How many posts to show. Not set, the source's own page size applies (10 on a default WordPress site). One request asks for at most 100. |
 | `offset` | `0` | How many of the newest posts to skip in the printed formats. Without `count`, the source's default page less `offset` is shown; set `count` for an exact length: [Splitting a feed across two lists](Splitting-a-feed-across-two-lists). |
-| `local_count` | `0` | How many posts to merge in through this site's REST API. With the stock shortcode it has no effect on a list from another site: [What the plugin does](What-the-plugin-does#merging-local-posts-into-a-remote-list). |
+| `local_count` | `0` | How many of this site's newest posts to merge into the list, through this site's REST API. With `0`, nothing is merged: [What the plugin does](What-the-plugin-does#merging-local-posts-into-a-remote-list). |
 
 ## Output
 
